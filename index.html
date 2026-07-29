@@ -1,0 +1,800 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>creative design</title>
+<meta name="generator" content="WYSIWYG Web Builder 20 - https://www.wysiwygwebbuilder.com">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="logonew2.jpg" rel="shortcut icon" type="image/x-icon">
+<link href="logonew2.jpg" rel="shortcut icon" type="image/x-icon">
+<link href="logonew2.jpg" rel="shortcut icon" type="image/x-icon">
+<link href="fontawesome6.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wdth,wght@75..100,300..800&700,400&display=swap" rel="stylesheet">
+<link href="A-4.css" rel="stylesheet">
+<link href="index.css" rel="stylesheet">
+<script src="jquery-3.7.1.min.js"></script>
+<script src="jquery-ui.min.js"></script>
+<script src="wb.slideshow.min.js"></script>
+<link rel="stylesheet" href="magnificpopup/magnific-popup.css">
+<script src="magnificpopup/jquery.magnific-popup.min.js"></script>
+<script src="wwb20.min.js"></script>
+<script>
+$(document).ready(function()
+{
+   $('#wb_LayoutGrid12').addClass('visibility-hidden');
+   $('#wb_Card5').addClass('visibility-hidden');
+   $('#wb_Card11').addClass('visibility-hidden');
+   $('#wb_Card12').addClass('visibility-hidden');
+   $('#wb_Card13').addClass('visibility-hidden');
+   function onScrollLayoutGrid12()
+   {
+      var $obj = $("#wb_LayoutGrid12");
+      if (!$obj.hasClass("in-viewport") && $obj.inViewPort(true))
+      {
+         $obj.addClass("in-viewport");
+         AnimateCss('wb_LayoutGrid12', 'transform-bounce-in-up', 5, 750);
+      }
+      else
+      if ($obj.hasClass("in-viewport") && !$obj.inViewPort(true))
+      {
+         $obj.removeClass("in-viewport");
+         AnimateCss('wb_LayoutGrid12', 'animate-fade-out', 0, 0);
+      }
+   }
+   if (!$('#wb_LayoutGrid12').inViewPort(true))
+   {
+      $('#wb_LayoutGrid12').addClass("in-viewport");
+   }
+   onScrollLayoutGrid12();
+   $(window).scroll(function(event)
+   {
+      onScrollLayoutGrid12();
+   });
+   $("a[data-rel='gallery24PhotoGallery']").attr('rel', 'gallery24PhotoGallery');
+   $("#gallery24PhotoGallery").magnificPopup({delegate:'a', type:'image', gallery: {enabled: true, navigateByImgClick: true}});
+   $('#gallery24PhotoGallery-filter a').click(function()
+   {
+      var value = $(this).data('filter-tag');
+      if (value == 'all')
+      {
+         $('#gallery24PhotoGallery .thumbnail').show('scale', 500);
+      }
+      else
+      {
+         var filter = "[data-filter-tag='" + value + "']";
+         $('#gallery24PhotoGallery .thumbnail:visible').not(filter).hide('scale', 500);
+         $('#gallery24PhotoGallery .thumbnail').filter(filter).show('scale', 500);
+      }
+      $('#gallery24PhotoGallery-filter a').removeClass('active');
+      $(this).addClass('active');
+   });
+   $('#gallery24PhotoGallery-filter a').eq(0).trigger('click');
+   function onScrollCard5()
+   {
+      var $obj = $("#wb_Card5");
+      if (!$obj.hasClass("in-viewport") && $obj.inViewPort(true))
+      {
+         $obj.addClass("in-viewport");
+         AnimateCss('wb_Card5', 'transform-bounce-in-up', 0, 750);
+      }
+      else
+      if ($obj.hasClass("in-viewport") && !$obj.inViewPort(true))
+      {
+         $obj.removeClass("in-viewport");
+         AnimateCss('wb_Card5', 'animate-fade-out', 0, 0);
+      }
+   }
+   if (!$('#wb_Card5').inViewPort(true))
+   {
+      $('#wb_Card5').addClass("in-viewport");
+   }
+   onScrollCard5();
+   $(window).scroll(function(event)
+   {
+      onScrollCard5();
+   });
+   function onScrollCard11()
+   {
+      var $obj = $("#wb_Card11");
+      if (!$obj.hasClass("in-viewport") && $obj.inViewPort(true))
+      {
+         $obj.addClass("in-viewport");
+         AnimateCss('wb_Card11', 'transform-bounce-in-up', 0, 750);
+      }
+      else
+      if ($obj.hasClass("in-viewport") && !$obj.inViewPort(true))
+      {
+         $obj.removeClass("in-viewport");
+         AnimateCss('wb_Card11', 'animate-fade-out', 0, 0);
+      }
+   }
+   if (!$('#wb_Card11').inViewPort(true))
+   {
+      $('#wb_Card11').addClass("in-viewport");
+   }
+   onScrollCard11();
+   $(window).scroll(function(event)
+   {
+      onScrollCard11();
+   });
+   function onScrollCard12()
+   {
+      var $obj = $("#wb_Card12");
+      if (!$obj.hasClass("in-viewport") && $obj.inViewPort(true))
+      {
+         $obj.addClass("in-viewport");
+         AnimateCss('wb_Card12', 'transform-bounce-in-up', 0, 750);
+      }
+      else
+      if ($obj.hasClass("in-viewport") && !$obj.inViewPort(true))
+      {
+         $obj.removeClass("in-viewport");
+         AnimateCss('wb_Card12', 'animate-fade-out', 0, 0);
+      }
+   }
+   if (!$('#wb_Card12').inViewPort(true))
+   {
+      $('#wb_Card12').addClass("in-viewport");
+   }
+   onScrollCard12();
+   $(window).scroll(function(event)
+   {
+      onScrollCard12();
+   });
+   function onScrollCard13()
+   {
+      var $obj = $("#wb_Card13");
+      if (!$obj.hasClass("in-viewport") && $obj.inViewPort(true))
+      {
+         $obj.addClass("in-viewport");
+         AnimateCss('wb_Card13', 'transform-bounce-in-up', 0, 750);
+      }
+      else
+      if ($obj.hasClass("in-viewport") && !$obj.inViewPort(true))
+      {
+         $obj.removeClass("in-viewport");
+         AnimateCss('wb_Card13', 'animate-fade-out', 0, 0);
+      }
+   }
+   if (!$('#wb_Card13').inViewPort(true))
+   {
+      $('#wb_Card13').addClass("in-viewport");
+   }
+   onScrollCard13();
+   $(window).scroll(function(event)
+   {
+      onScrollCard13();
+   });
+   $("#SlideShow1").slideshow(
+   {
+      interval: 1000,
+      type: 'sequence',
+      effect: 'none',
+      direction: '',
+      pagination: true,
+      fullscreen: 4,
+      maxWidth: 1920,
+      effectlength: 2000
+   });
+   $("#SlideShow1_back a").click(function()
+   {
+      $('#SlideShow1').slideshow('previmage');
+   });
+   $("#SlideShow1_next a").click(function()
+   {
+      $('#SlideShow1').slideshow('nextimage');
+   });
+   $("a[href*='#footer15LayoutGrid2']").click(function(event)
+   {
+      event.preventDefault();
+      $('html, body').stop().animate({ scrollTop: $('#wb_footer15LayoutGrid2').offset().top }, 600, 'easeOutExpo');
+   });
+   if (navigator.userAgent.indexOf('Safari') != -1 && navigator.userAgent.indexOf('Chrome') == -1) {$('#preloader').remove();}
+});
+$(window).on('load', function()
+{
+   $('#preloader').remove();
+});
+</script>
+</head>
+<body>
+<div id="wb_LayoutGrid3">
+<div id="LayoutGrid3">
+<div class="row">
+<div class="col-1">
+<div id="wb_Image1">
+<a href="./index.html"><img src="images/creativelogo2.png" id="Image1" alt="" width="131" height="31"></a>
+</div>
+</div>
+<div class="col-2">
+<div id="wb_ResponsiveMenu1">
+<label class="toggle" for="ResponsiveMenu1-submenu" id="ResponsiveMenu1-title">Menu<span id="ResponsiveMenu1-icon"><span>&nbsp;</span><span>&nbsp;</span><span>&nbsp;</span></span></label>
+<input type="checkbox" id="ResponsiveMenu1-submenu">
+<ul class="ResponsiveMenu1" id="ResponsiveMenu1" role="menu">
+<li role="menuitem"><a href="#LayoutGridabout" class="nav-link">ABOUT</a></li>
+<li role="menuitem"><a href="#LayoutGridServices" class="nav-link">SERVICES</a></li>
+<li role="menuitem"><a href="#LayoutGridWork" class="nav-link">WORK</a></li>
+<li role="menuitem">
+<label for="ResponsiveMenu1-submenu-0" class="toggle">PANORAMIC&nbsp;WALKTHROUGHS<span class="arrow-down"></span></label>
+<a href="javascript:void(0)" class="nav-link">PANORAMIC&nbsp;WALKTHROUGHS<span class="arrow-down"></span></a>
+<input type="checkbox" id="ResponsiveMenu1-submenu-0">
+<ul role="menu">
+<li role="menuitem"><a href="https://designeramer.github.io/creativedesign/135helioz/index.htm" target="_blank" class="nav-link">135&nbsp;Helio&nbsp;Z&nbsp;Villa</a></li>
+<li role="menuitem"><a href="https://designeramer.github.io/creativedesign/yahyafarmhouse/index.htm" target="_blank" class="nav-link">Harun&nbsp;Yahya&nbsp;Farmhouse</a></li>
+<li role="menuitem"><a href="https://designeramer.github.io/creativedesign/ahlanclinic/index.htm" target="_blank" class="nav-link">Ahlan&nbsp;clinic&nbsp;Sharjah</a></li>
+</ul>
+</li>
+<li role="menuitem"><a href="#contact4LayoutGrid1" class="nav-link">CONTACT</a></li>
+</ul>
+
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="wb_LayoutGrid2">
+<div id="LayoutGrid2">
+<div class="row">
+<div class="col-1">
+<ul id="SlideShow1">
+<li><img class="image" width="2500" height="1250" src="images/3729pason.jpg" alt="" title=""></li>
+<li><img class="image" width="2500" height="1250" src="images/buildings.jpg" style="display:none;" alt="" title=""></li>
+<li><img class="image" width="2500" height="1250" src="images/helio4033.jpg" style="display:none;" alt="" title=""></li>
+<li><img class="image" width="2500" height="1250" src="images/helionewvilla.jpg" style="display:none;" alt="" title=""></li>
+<li><img class="image" width="2500" height="1250" src="images/heliovilla.jpg" style="display:none;" alt="" title=""></li>
+<li><img class="image" width="2500" height="1250" src="images/modernajman.png" style="display:none;" alt="" title=""></li>
+<li><img class="image" width="2500" height="1250" src="images/mufidajman.jpg" style="display:none;" alt="" title=""></li>
+<li><img class="image" width="2500" height="1250" src="images/nadalsheeba.jpg" style="display:none;" alt="" title=""></li>
+<div class="caption"><div class="caption_background"><div class="caption_text"></div></div></div>
+<div id="SlideShow1_back"><a class="carousel-control-prev" role="button"><span class="carousel-control-prev-icon" aria-hidden="true"></span></a></div>
+<div id="SlideShow1_next"><a class="carousel-control-next" role="button"><span class="carousel-control-next-icon" aria-hidden="true"></span></a></div>
+</ul>
+</div>
+<div class="col-2">
+<div id="wb_LayoutGrid20">
+<div id="LayoutGrid20">
+<div class="row">
+<div class="col-1">
+</div>
+</div>
+</div>
+</div>
+<div id="wb_LayoutGrid4">
+<div id="LayoutGrid4">
+<div class="row">
+<div class="col-1">
+<div id="wb_Card5" class="card">
+<div id="Card5-card-header">500+</div>
+<div id="Card5-card-body">
+<div id="Card5-card-item1">HAPPY CLIENTS<br></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="wb_LayoutGrid5">
+<div id="LayoutGrid5">
+<div class="row">
+<div class="col-1">
+</div>
+</div>
+</div>
+</div>
+<div id="wb_LayoutGrid6">
+<div id="LayoutGrid6">
+<div class="row">
+<div class="col-1">
+<div id="wb_Card11" class="card">
+<div id="Card11-card-header">100+</div>
+<div id="Card11-card-body">
+<div id="Card11-card-item1">PROPERTIES SOLD</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="wb_LayoutGrid14">
+<div id="LayoutGrid14">
+<div class="row">
+<div class="col-1">
+</div>
+</div>
+</div>
+</div>
+<div id="wb_LayoutGrid15">
+<div id="LayoutGrid15">
+<div class="row">
+<div class="col-1">
+<div id="wb_Card12" class="card">
+<div id="Card12-card-header">20+</div>
+<div id="Card12-card-body">
+<div id="Card12-card-item1">YEARS EXPERIENCE</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="wb_LayoutGrid16">
+<div id="LayoutGrid16">
+<div class="row">
+<div class="col-1">
+</div>
+</div>
+</div>
+</div>
+<div id="wb_LayoutGrid18">
+<div id="LayoutGrid18">
+<div class="row">
+<div class="col-1">
+<div id="wb_Card13" class="card">
+<div id="Card13-card-header">100%</div>
+<div id="Card13-card-body">
+<div id="Card13-card-item1">CLIENTS SATISFACTION</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="wb_LayoutGrid19">
+<div id="LayoutGrid19">
+<div class="row">
+<div class="col-1">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="wb_LayoutGrid1">
+<div id="LayoutGrid1">
+<div class="row">
+<div class="col-1">
+</div>
+</div>
+</div>
+</div>
+<div id="wb_LayoutGridabout">
+<div id="LayoutGridabout">
+<div class="row">
+<div class="col-1">
+<div id="wb_Text1">
+<span style="color:#FFA500;font-family:'Open Sans';font-weight:700;font-size:13px;"><strong>ABOUT US</strong></span>
+</div>
+<div id="wb_Text2">
+<span style="color:#404040;font-family:Calibri;font-size:20px;line-height:26px;">Founded in 2006, CREATIVE DESIGN is a collective of Architects, Engineers, Interior designers, Developers. We believe every pixel should have purpose, every interaction should spark joy, and every project should push boundaries.<strong><br></strong></span>
+</div>
+<div id="wb_Text3">
+<span style="color:#404040;font-family:Calibri;font-size:24px;line-height:31px;"><strong><em>We Dont Just Build Walls, We Shape Living.<br>Where Every Space Tell's a Legacy.<br></em></strong></span>
+</div>
+</div>
+<div class="col-2">
+</div>
+<div class="col-3">
+<div id="wb_Image6">
+<img src="images/logonew4.jpg" id="Image6" alt="" width="468" height="384">
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="wb_LayoutGrid17">
+<div id="LayoutGrid17">
+<div class="row">
+<div class="col-1">
+</div>
+</div>
+</div>
+</div>
+<div id="wb_LayoutGridServices">
+<div id="LayoutGridServices">
+<div class="row">
+<div class="col-1">
+<div id="wb_Text7">
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<p>what we do</p>
+</div>
+<div id="wb_Text8">
+<p>Our Services</p>
+<br>
+<br>
+</div>
+<div id="wb_LayoutGrid7">
+<div id="LayoutGrid7">
+<div class="row">
+<div class="col-1">
+</div>
+</div>
+</div>
+</div>
+<div id="wb_LayoutGrid8">
+<div id="LayoutGrid8">
+<div class="row">
+<div class="col-1">
+<div id="wb_Card1" class="card">
+<div id="Card1-card-header">URBAN PLANNING</div>
+</div>
+</div>
+<div class="col-2">
+</div>
+<div class="col-3">
+<div id="wb_Card2" class="card">
+<div id="Card2-card-header">ARCHITECTURE</div>
+</div>
+</div>
+<div class="col-4">
+</div>
+<div class="col-5">
+<div id="wb_Card3" class="card">
+<div id="Card3-card-header">INTERIOR DESIGN</div>
+</div>
+</div>
+<div class="col-6">
+</div>
+<div class="col-7">
+<div id="wb_Card4" class="card">
+<div id="Card4-card-header">LANDSCAPE</div>
+</div>
+</div>
+<div class="col-8">
+</div>
+</div>
+</div>
+</div>
+<div id="wb_LayoutGrid9">
+<div id="LayoutGrid9">
+<div class="row">
+<div class="col-1">
+</div>
+</div>
+</div>
+</div>
+<div id="wb_LayoutGrid10">
+<div id="LayoutGrid10">
+<div class="row">
+<div class="col-1">
+<div id="wb_Card7" class="card">
+<div id="Card7-card-header">TURNKEY PROJECTS</div>
+</div>
+</div>
+<div class="col-2">
+</div>
+<div class="col-3">
+<div id="wb_Card8" class="card">
+<div id="Card8-card-header">SITE SUPERVISION</div>
+</div>
+</div>
+<div class="col-4">
+</div>
+<div class="col-5">
+<div id="wb_Card10" class="card">
+<div id="Card10-card-header">CONSULTATION</div>
+</div>
+</div>
+<div class="col-6">
+</div>
+<div class="col-7">
+<div id="wb_Card9" class="card">
+<div id="Card9-card-header">CONSTRUCTION</div>
+</div>
+</div>
+<div class="col-8">
+</div>
+</div>
+</div>
+</div>
+<div id="wb_LayoutGrid12">
+<div id="LayoutGrid12">
+<div class="row">
+<div class="col-1">
+</div>
+</div>
+</div>
+</div>
+<div id="wb_LayoutGrid21">
+<div id="LayoutGrid21">
+<div class="row">
+<div class="col-1">
+</div>
+<div class="col-2">
+<div id="wb_Card6" class="card">
+<div id="Card6-card-body">
+<div id="Card6-card-item0"><a href="https://wa.me/+971561647992?text=Hi%2c%20I%27d%20like%20to%20enquire%20about%20your%20design%20%26%20construction%20services." title="WhatsApp"><i class="fa fa-brands fa-whatsapp"></i></a></div>
+<div id="Card6-card-item1">Whatsapp<br>Enquiry</div>
+</div>
+</div>
+</div>
+<div class="col-3">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="wb_LayoutGrid11">
+<div id="LayoutGrid11">
+<div class="row">
+<div class="col-1">
+</div>
+</div>
+</div>
+</div>
+<div id="wb_LayoutGridWork">
+<div id="LayoutGridWork">
+<div class="row">
+<div class="col-1">
+<div id="wb_LayoutGrid13">
+<div id="LayoutGrid13">
+<div class="row">
+<div class="col-1">
+<div id="wb_Text5">
+<br>
+<br>
+<br>
+<br>
+<p>OUR WORKS</p>
+<br>
+<br>
+<br>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="wb_gallery24LayoutGrid">
+<div id="gallery24LayoutGrid">
+<div class="col-1">
+<div id="wb_gallery24PhotoGallery">
+<div id="gallery24PhotoGallery-filter">
+<a data-filter-tag="Architecture">Architecture</a>
+<a data-filter-tag="Interiors">Interiors</a>
+<a data-filter-tag="Landscape">Landscape</a>
+</div>
+<div id="gallery24PhotoGallery">
+<div class="thumbnails">
+<div class="thumbnail" data-filter-tag="Architecture">
+<a href="images/pasonajman.jpg" data-rel=""><img alt="" src="images/pasonajman.jpg" class="image" width="309" height="155"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Architecture">
+<a href="images/malikajman.jpg" data-rel=""><img alt="" src="images/malikajman.jpg" class="image" width="309" height="309"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Architecture">
+<a href="images/nuamiyaajman.jpg" data-rel=""><img alt="" src="images/nuamiyaajman.jpg" class="image" width="309" height="309"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Architecture">
+<a href="images/mufidajman.jpg" data-rel=""><img alt="" src="images/mufidajman.jpg" class="image" width="309" height="158"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Architecture">
+<a href="images/nassardubai.jpg" data-rel=""><img alt="" src="images/nassardubai.jpg" class="image" width="309" height="185"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Architecture">
+<a href="images/rawabiajman.jpg" data-rel=""><img alt="" src="images/rawabiajman.jpg" class="image" width="309" height="187"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Architecture">
+<a href="images/helio2villa.jpg" data-rel=""><img alt="" src="images/helio2villa.jpg" class="image" width="309" height="155"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Architecture">
+<a href="images/zahyavilla.jpg" data-rel=""><img alt="" src="images/zahyavilla.jpg" class="image" width="309" height="161"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Architecture">
+<a href="images/wiseindian.jpg" data-rel=""><img alt="" src="images/wiseindian.jpg" class="image" width="309" height="99"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Architecture">
+<a href="images/modernajman.png" data-rel=""><img alt="" src="images/modernajman.png" class="image" width="309" height="161"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Architecture">
+<a href="images/modernhelio.jpg" data-rel=""><img alt="" src="images/modernhelio.jpg" class="image" width="309" height="155"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Architecture">
+<a href="images/townhousehelio.jpg" data-rel=""><img alt="" src="images/townhousehelio.jpg" class="image" width="309" height="185"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Architecture">
+<a href="images/rayyanshaik1.jpg" data-rel=""><img alt="" src="images/rayyanshaik1.jpg" class="image" width="309" height="206"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Architecture">
+<a href="images/rayyanshaik2.jpg" data-rel=""><img alt="" src="images/rayyanshaik2.jpg" class="image" width="309" height="278"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Architecture">
+<a href="images/abdulazizajman.png" data-rel=""><img alt="" src="images/abdulazizajman.png" class="image" width="309" height="155"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Architecture">
+<a href="images/bahyaajman.jpg" data-rel=""><img alt="" src="images/bahyaajman.jpg" class="image" width="309" height="288"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Architecture">
+<a href="images/heliovilla.jpg" data-rel=""><img alt="" src="images/heliovilla.jpg" class="image" width="309" height="155"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Architecture">
+<a href="images/jurfvilla.jpg" data-rel=""><img alt="" src="images/jurfvilla.jpg" class="image" width="309" height="161"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Architecture">
+<a href="images/modernhelio.jpg" data-rel=""><img alt="" src="images/modernhelio.jpg" class="image" width="309" height="155"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Architecture">
+<a href="images/heliozclassic.png" data-rel=""><img alt="" src="images/heliozclassic.png" class="image" width="309" height="206"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Architecture">
+<a href="images/parkodubai.jpg" data-rel=""><img alt="" src="images/parkodubai.jpg" class="image" width="309" height="211"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Interiors">
+<a href="images/nassarmb.jpg" data-rel=""><img alt="" src="images/nassarmb.jpg" class="image" width="309" height="239"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Interiors">
+<a href="images/nassarbed.jpg" data-rel=""><img alt="" src="images/nassarbed.jpg" class="image" width="309" height="239"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Interiors">
+<a href="images/nassarfamily.jpg" data-rel=""><img alt="" src="images/nassarfamily.jpg" class="image" width="309" height="239"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Interiors">
+<a href="images/nassarhall.jpg" data-rel=""><img alt="" src="images/nassarhall.jpg" class="image" width="309" height="239"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Interiors">
+<a href="images/nassarfamily2.jpg" data-rel=""><img alt="" src="images/nassarfamily2.jpg" class="image" width="309" height="161"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Interiors">
+<a href="images/nassarbedroom1.jpg" data-rel=""><img alt="" src="images/nassarbedroom1.jpg" class="image" width="309" height="232"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Interiors">
+<a href="images/nassarbedroom2.jpg" data-rel=""><img alt="" src="images/nassarbedroom2.jpg" class="image" width="309" height="161"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Interiors">
+<a href="images/nassarbedroomguest.jpg" data-rel=""><img alt="" src="images/nassarbedroomguest.jpg" class="image" width="309" height="161"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Interiors">
+<a href="images/nassarfamily2.jpg" data-rel=""><img alt="" src="images/nassarfamily2.jpg" class="image" width="309" height="161"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Interiors">
+<a href="images/nassarlobby.jpg" data-rel=""><img alt="" src="images/nassarlobby.jpg" class="image" width="309" height="161"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Interiors">
+<a href="images/nassarmajlis.jpg" data-rel=""><img alt="" src="images/nassarmajlis.jpg" class="image" width="309" height="161"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Interiors">
+<a href="images/opearmb.jpg" data-rel=""><img alt="" src="images/opearmb.jpg" class="image" width="309" height="161"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Interiors">
+<a href="images/operabed.jpg" data-rel=""><img alt="" src="images/operabed.jpg" class="image" width="309" height="161"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Interiors">
+<a href="images/operadine.jpg" data-rel=""><img alt="" src="images/operadine.jpg" class="image" width="309" height="174"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Interiors">
+<a href="images/parkobed1.jpg" data-rel=""><img alt="" src="images/parkobed1.jpg" class="image" width="309" height="161"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Interiors">
+<a href="images/parkohall.jpg" data-rel=""><img alt="" src="images/parkohall.jpg" class="image" width="309" height="161"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Interiors">
+<a href="images/parkomb.jpg" data-rel=""><img alt="" src="images/parkomb.jpg" class="image" width="309" height="161"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Interiors">
+<a href="images/parkodine.jpg" data-rel=""><img alt="" src="images/parkodine.jpg" class="image" width="309" height="161"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Interiors">
+<a href="images/parkobed2.jpg" data-rel=""><img alt="" src="images/parkobed2.jpg" class="image" width="309" height="161"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Landscape">
+<a href="images/pargola2.jpg" data-rel=""><img alt="" src="images/pargola2.jpg" class="image" width="309" height="148"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Landscape">
+<a href="images/pergola1.jpg" data-rel=""><img alt="" src="images/pergola1.jpg" class="image" width="309" height="148"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Landscape">
+<a href="images/sitting1.jpg" data-rel=""><img alt="" src="images/sitting1.jpg" class="image" width="309" height="148"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Landscape">
+<a href="images/sitting2.jpg" data-rel=""><img alt="" src="images/sitting2.jpg" class="image" width="309" height="148"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Landscape">
+<a href="images/sittingarea.jpg" data-rel=""><img alt="" src="images/sittingarea.jpg" class="image" width="309" height="148"></a>
+</div>
+<div class="thumbnail" data-filter-tag="Landscape">
+<a href="images/carside.jpg" data-rel=""><img alt="" src="images/carside.jpg" class="image" width="309" height="148"></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="wb_contact4LayoutGrid1">
+<div id="contact4LayoutGrid1">
+<div class="row">
+<div class="col-1">
+<div id="wb_contact4Heading">
+<h1 id="contact4Heading">Contacts</h1>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="wb_footer15LayoutGrid2">
+<div id="footer15LayoutGrid2-overlay"></div>
+<div id="footer15LayoutGrid2">
+<div class="row">
+<div class="col-1">
+<label for="LayoutGrid6" id="footer15Label1">Address</label>
+<div id="wb_footer15Text1">
+<p>Falcon Towers B-1</p>
+<p>Flat-801, 8th floor</p>
+<p>Rashidiya-2, Ajman-UAE</p>
+<p>Phone: 067443345</p>
+<p>Email: creativedsn@gmail.com</p>
+</div>
+<label for="LayoutGrid6" id="footer15Label4">Follow Us</label>
+<div id="wb_footer15Icon1">
+<a href="./index.html"><div id="footer15Icon1"><i class="fa fa-rss"></i></div></a>
+</div>
+<div id="wb_footer15Icon2">
+<a href="./index.html"><div id="footer15Icon2"><i class="fa fa-brands fa-facebook"></i></div></a>
+</div>
+<div id="wb_footer15Icon3">
+<a href="./index.html"><div id="footer15Icon3"><i class="fa fa-brands fa-x-twitter"></i></div></a>
+</div>
+<div id="wb_footer15Icon4">
+<a href="https://ae.linkedin.com/company/creative-design-engineering-consultants"><div id="footer15Icon4"><i class="fa fa-brands fa-linkedin"></i></div></a>
+</div>
+</div>
+<div class="col-2">
+<div id="wb_footer15Label2">
+<h3 id="footer15Label2">Visit our Office</h3>
+</div>
+<table id="Table1">
+<tr>
+<td class="cell0"><p style="font-size:13px;line-height:16px;"><span style="font-size:16px;line-height:18px;font-weight:bold;">Monday</span></p></td>
+<td class="cell1"><p style="font-size:13px;line-height:16px;"><span style="font-size:16px;line-height:18px;">09:00</span><span style="font-size:16px;line-height:18px;">&nbsp;</span><span style="font-size:16px;line-height:18px;">AM - 06:00</span><span style="font-size:16px;line-height:18px;">&nbsp;</span><span style="font-size:16px;line-height:18px;">PM</span><span style="font-size:16px;line-height:18px;">&nbsp;</span></p></td>
+</tr>
+<tr>
+<td class="cell0"><p style="font-size:13px;line-height:16px;"><span style="font-size:16px;line-height:18px;font-weight:bold;">Tuesday</span></p></td>
+<td class="cell1"><p style="font-size:13px;line-height:16px;"><span style="font-size:16px;line-height:18px;">09:00</span><span style="font-size:16px;line-height:18px;">&nbsp;</span><span style="font-size:16px;line-height:18px;">AM - 06:00</span><span style="font-size:16px;line-height:18px;">&nbsp;</span><span style="font-size:16px;line-height:18px;">PM</span><span style="font-size:16px;line-height:18px;">&nbsp;</span></p></td>
+</tr>
+<tr>
+<td class="cell0"><p style="font-size:13px;line-height:16px;"><span style="font-size:16px;line-height:18px;font-weight:bold;">Wednesday</span></p></td>
+<td class="cell1"><p style="font-size:13px;line-height:16px;"><span style="font-size:16px;line-height:18px;">09:00 AM - 06:00 PM </span></p></td>
+</tr>
+<tr>
+<td class="cell0"><p style="font-size:13px;line-height:16px;"><span style="font-size:16px;line-height:18px;font-weight:bold;">Thursday</span></p></td>
+<td class="cell1"><p style="font-size:13px;line-height:16px;"><span style="font-size:16px;line-height:18px;">09:00</span><span style="font-size:16px;line-height:18px;">&nbsp;</span><span style="font-size:16px;line-height:18px;">AM - 06:00</span><span style="font-size:16px;line-height:18px;">&nbsp;</span><span style="font-size:16px;line-height:18px;">PM</span><span style="font-size:16px;line-height:18px;">&nbsp;</span></p></td>
+</tr>
+<tr>
+<td class="cell0"><p style="font-size:13px;line-height:16px;"><span style="font-size:16px;line-height:18px;font-weight:bold;">Friday</span></p></td>
+<td class="cell1"><p style="font-size:13px;line-height:16px;"><span style="font-size:16px;line-height:18px;">09:00</span><span style="font-size:16px;line-height:18px;">&nbsp;</span><span style="font-size:16px;line-height:18px;">AM - 06:00</span><span style="font-size:16px;line-height:18px;">&nbsp;</span><span style="font-size:16px;line-height:18px;">PM</span><span style="font-size:16px;line-height:18px;">&nbsp;</span></p></td>
+</tr>
+<tr>
+<td class="cell0"><p style="font-size:13px;line-height:16px;"><span style="font-size:16px;line-height:18px;font-weight:bold;">Saturday</span></p></td>
+<td class="cell1"><p style="font-size:13px;line-height:16px;"><span style="font-size:16px;line-height:18px;">09:00</span><span style="font-size:16px;line-height:18px;">&nbsp;</span><span style="font-size:16px;line-height:18px;">AM - 0</span><span style="font-size:16px;line-height:18px;">2</span><span style="font-size:16px;line-height:18px;">:00</span><span style="font-size:16px;line-height:18px;">&nbsp;</span><span style="font-size:16px;line-height:18px;">PM</span><span style="font-size:16px;line-height:18px;">&nbsp;</span></p></td>
+</tr>
+<tr>
+<td class="cell0"><p style="font-size:13px;line-height:16px;"><span style="font-size:16px;line-height:18px;font-weight:bold;">Sunday</span></p></td>
+<td class="cell1"><p style="font-size:13px;line-height:16px;"><span style="font-size:16px;line-height:18px;">Closed</span></p></td>
+</tr>
+</table>
+</div>
+<div class="col-3">
+<label for="LayoutGrid6" id="footer15Label3">Contact Us</label>
+<div id="wb_Text4">
+<p>Feel free to contact us </p>
+<p>for Building construction project, latest updates, or any enquiries.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="preloader"></div>
+</body>
+</html>
